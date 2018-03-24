@@ -1,4 +1,14 @@
 Welcome to the langwiki_dev wiki!
 
 ## 汉字古今中外读音查询
-http://langwiki.org/tools/dict
+https://langwiki.org/tools/dict
+
+## 简易机器人订制平台
+https://langwiki.org/tools/aibot
+
+## 计算机围棋
+https://langwiki.org/tools/go （棋力8k）
+
+https://langwiki.org/tools/weigo （棋力1d）
+
+使用方法：进入后点击菜单“≡”, 选择 New File 开始新局，再在对手栏选择“机器人小薇”，点击 OK 开始。
