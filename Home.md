@@ -12,3 +12,6 @@ https://langwiki.org/tools/go （棋力8k）
 https://langwiki.org/tools/weigo （棋力1d）
 
 使用方法：进入后点击菜单“≡”, 选择 New File 开始新局，再在对手栏选择“机器人小薇”，点击 OK 开始。
+
+## 基于RIME中州韵引擎的黑客键盘
+https://github.com/nlpguyz/hackerskeyboard
