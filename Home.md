@@ -1,6 +1,6 @@
 Welcome to the langwiki_dev wiki!
 
-## 汉字古今中外读音查询
+## 汉字古今中外读音查询、汉字-中古音转码、日文转假名、谚文转汉谚文等
 https://langwiki.org/tools/dict
 
 ## 简易机器人订制平台
